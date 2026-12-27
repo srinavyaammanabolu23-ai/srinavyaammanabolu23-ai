@@ -1,24 +1,36 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Sri Navya Ammanabolu | CSE AI & ML student | Data analytics, UI/UX and applied AI" width="100%" />
+<img src="assets/profile-banner.svg" alt="Sri Navya Ammanabolu | CSE AI & ML student | Applied AI, Software Engineering, Data Analytics and UI/UX" width="100%" />
 
 <br />
 
-**Building practical projects. Learning continuously. Making data useful.**
+**Building intelligent applications. Exploring software engineering. Turning data into decisions.**
 
 </div>
 
 ## 👋 About me
 
-I'm Sri Navya, a final-year B.Tech Computer Science and Engineering (AI & ML) student in Hyderabad, India. I enjoy exploring how data, design and technology can solve everyday problems.
+I'm Sri Navya, a final-year B.Tech Computer Science and Engineering (Artificial Intelligence & Machine Learning) student in Hyderabad, India. I enjoy building practical AI-powered applications, exploring software engineering and using data and design to solve everyday problems.
 
-- 🎓 B.Tech CSE (AI & ML), graduating in 2027
-- 📊 Interested in data analytics, business insights and visualisation
+- 🎓 B.Tech CSE (AI & ML), Bharath Institute of Engineering and Technology · Class of 2027
+- 🤖 AI & ML: applied AI, LLM integrations and intelligent application development
+- 💻 Software engineering: full-stack applications, REST APIs, authentication and responsive interfaces
+- 📊 Data analytics: Excel, SQL, business insights and visualisation
 - 🎨 Exploring UI/UX design and user-friendly applications
 - 🌱 Currently strengthening Excel, SQL and Power BI through hands-on practice
-- 💼 Open to internships and entry-level technology opportunities
+- 💼 Open to software engineering, AI, data analytics and other entry-level technology opportunities
+
+## 💼 Experience
+
+**Software Development Intern · Thiranex** | June 2026
+
+Worked on web application development, including frontend interfaces, API integration, authentication, database-backed workflows and deployment. Internship projects include TaskFlow and BlogFlow.
 
 ## 🛠️ Skills & tools
+
+**Applied AI & machine learning**
+
+Python · Machine learning coursework · LLM API integration · Structured AI outputs
 
 **Data & analytics**
 
@@ -26,14 +38,19 @@ I'm Sri Navya, a final-year B.Tech Computer Science and Engineering (AI & ML) st
 ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square)
 ![Power BI](https://img.shields.io/badge/Power%20BI-Learning-F2C811?style=flat-square)
 
-**Programming & web development**
+**Software engineering & full-stack development**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-353535?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Other tools and concepts:** MySQL · Tailwind CSS · Postman · REST APIs · JWT authentication · Vercel · Render
 
 ## ✨ Featured projects
 
@@ -43,6 +60,8 @@ I'm Sri Navya, a final-year B.Tech Computer Science and Engineering (AI & ML) st
 | [**Career Craft**](https://github.com/srinavyaammanabolu23-ai/Career-Craft) | Full-stack career guidance and skill discovery. |
 | [**TripCraft AI**](https://github.com/srinavyaammanabolu23-ai/TripCraft-AI) | Interactive travel planning with structured AI-generated itineraries. |
 | [**FinMandate**](https://github.com/srinavyaammanabolu23-ai/FinMandate) | A hackathon prototype for purpose-aware AI safety guardrails. |
+| [**TaskFlow**](https://github.com/srinavyaammanabolu23-ai/Taskflow.ai) | Task management with a Kanban interface, authentication and productivity insights. |
+| [**BlogFlow**](https://github.com/srinavyaammanabolu23-ai/blog) | Full-stack blogging platform with authentication, posts and comments. |
 
 ## 📈 What I'm working on
 
@@ -52,11 +71,16 @@ A hands-on Excel and SQL practice project using synthetic retail transactions. I
 
 ## 🏅 Beyond the code
 
-NCC B and C certificate holder, with experience participating in technical workshops, hackathons and collaborative student projects.
+- AWS Solutions Architecture Job Simulation (Forage)
+- Thiranex Internship Completion Certificate
+- Participant in AWS India Tech & IBM SkillsBuild GenAI and Google Cloud Gen AI Exchange hackathons
+- NCC B and C certificate holder; trained in leadership, discipline and teamwork.
 
 ---
 
 <div align="center">
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/srinavya-ai/)
 
 **Thank you for visiting my profile!**
 
