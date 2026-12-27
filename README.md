@@ -69,6 +69,10 @@ Python · Machine learning coursework · LLM API integration · Structured AI ou
 
 A hands-on Excel and SQL practice project using synthetic retail transactions. I'm working towards a sales dashboard, regional and product analysis, and business recommendations backed by data.
 
+**LUMO – Interactive Programming Learning App** · *In progress*
+
+A gamified learning platform designed to help users develop programming skills in Python, C++ and more through interactive games, bite-sized lessons, quizzes and hands-on coding challenges. The goal is to make practice engaging and help learners build confidence step by step.
+
 ## 🏅 Beyond the code
 
 - AWS Solutions Architecture Job Simulation (Forage)
