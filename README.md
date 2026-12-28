@@ -58,7 +58,7 @@ The **Source & README** links open public GitHub projects with code and setup in
 
 | Project | Focus | Source & README | Deployed app |
 | :--- | :--- | :--- | :--- |
-| **RetailLens — Retail Sales & Profit Analysis** | Interactive Excel/SQL case study with private CSV upload, filters, KPIs, insights and exports. AI-assisted practice project. | [View project](https://github.com/srinavyaammanabolu23-ai/srinavyaammanabolu23-ai/tree/main/projects/retail-sales-analysis#readme) | [Dashboard source](https://github.com/srinavyaammanabolu23-ai/srinavyaammanabolu23-ai/tree/main/projects/retail-sales-analysis/web) |
+| **RetailLens — Retail Sales & Profit Analysis** | Interactive Excel/SQL case study with private CSV upload, filters, KPIs, insights and exports. AI-assisted practice project. | [View project](https://github.com/srinavyaammanabolu23-ai/retail-sales-analysis#readme) | [Dashboard source](https://github.com/srinavyaammanabolu23-ai/retail-sales-analysis/tree/main/web) |
 | **WebGrade** | Multi-source product comparison, price normalisation and rating tiers. | [View project](https://github.com/srinavyaammanabolu23-ai/webgrade#readme) | [Try guest search](https://webgrade-ten.vercel.app/) |
 | **Career Craft** | Full-stack career guidance and skill discovery. | [View project](https://github.com/srinavyaammanabolu23-ai/Career-Craft#readme) | [Open sign-in page](https://career-craft-beta.vercel.app/) |
 | **TripCraft AI** | Interactive travel planning with structured AI-generated itineraries. | [View project](https://github.com/srinavyaammanabolu23-ai/TripCraft-AI#readme) | [Try itinerary planner](https://tripcraft-ai-eta.vercel.app/) |
