@@ -60,12 +60,12 @@ The **Source & README** links open complete public GitHub repositories with proj
 | :--- | :--- | :--- | :--- |
 | **WebGrade** | Multi-source product comparison, price normalisation and rating tiers. | [View project](https://github.com/srinavyaammanabolu23-ai/webgrade#readme) | [Try guest search](https://webgrade-ten.vercel.app/) |
 | **Career Craft** | Full-stack career guidance and skill discovery. | [View project](https://github.com/srinavyaammanabolu23-ai/Career-Craft#readme) | [Open sign-in page](https://career-craft-beta.vercel.app/) |
-| **TripCraft AI** | Interactive travel planning with structured AI-generated itineraries. | [View project](https://github.com/srinavyaammanabolu23-ai/TripCraft-AI#readme) | [Open trip planner](https://tripcraft-ai-eta.vercel.app/) |
+| **TripCraft AI** | Interactive travel planning with structured AI-generated itineraries. | [View project](https://github.com/srinavyaammanabolu23-ai/TripCraft-AI#readme) | [Try itinerary planner](https://tripcraft-ai-eta.vercel.app/) |
 | **FinMandate** | A hackathon prototype for purpose-aware AI safety guardrails. | [View project](https://github.com/srinavyaammanabolu23-ai/FinMandate#readme) | Source available |
 | **TaskFlow** | Task management with a Kanban interface, authentication and productivity insights. | [View project](https://github.com/srinavyaammanabolu23-ai/Taskflow.ai#readme) | Source available |
 | **BlogFlow** | Full-stack blogging platform with authentication, posts and comments. | [View project](https://github.com/srinavyaammanabolu23-ai/blog#readme) | [Open homepage](https://blog-seven-delta-90.vercel.app/) |
 
-*Student projects: public websites may require sign-in, backend availability or a brief startup wait. Source and documentation remain accessible independently of hosting.*
+*Demo checks (28 Dec 2026): WebGrade guest search and TripCraft itinerary generation worked with sample inputs. Career Craft sign-in page and BlogFlow homepage opened; account and publishing features have not been tested. Hosted backends may need a brief startup wait. Source and documentation remain accessible independently of hosting.*
 
 ## 📈 What I'm working on
 
