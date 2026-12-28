@@ -69,9 +69,9 @@ The **Source & README** links open complete public GitHub repositories with proj
 
 ## 📈 What I'm working on
 
-**Retail Sales & Profit Analysis** · *In progress*
+**[Retail Sales & Profit Analysis](https://github.com/srinavyaammanabolu23-ai/srinavyaammanabolu23-ai/tree/main/projects/retail-sales-analysis#readme)** · *Worked practice project; learning in progress*
 
-A hands-on Excel and SQL practice project using synthetic retail transactions. I'm working towards a sales dashboard, regional and product analysis, and business recommendations backed by data.
+An AI-assisted Excel and SQL analysis of 240 fictional retail orders. The published reference includes a dashboard preview, SQL queries, reproducible workbook generation and verified sales, margin and product insights. I'm practicing the formulas and queries to explain the results independently.
 
 **LUMO – Interactive Programming Learning App** · *In progress*
 
