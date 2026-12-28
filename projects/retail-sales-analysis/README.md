@@ -46,3 +46,9 @@ Review promotions by product and margin, investigate the October-to-November mar
 2. Reproduce the sales/profit totals in Excel with SUM and SQL with JOIN, SUM and GROUP BY. Verify both match.
 3. Build a PivotTable of region vs. net sales and profit. Explain why margin is SUM(profit)/SUM(net_sales), not AVERAGE(row_margin).
 4. Explain two findings without reading this guide. Keep the synthetic-data caveat and describe your own contribution honestly.
+
+## Interactive web dashboard
+
+The `web/` folder contains the deploy-ready static RetailLens dashboard. It uses the same synthetic transactions and product costs, offers city/month/channel/category filters, interactive KPI and bar-chart summaries, transaction browsing, filtered CSV export, and the complete workbook download. No backend, account data or API keys are needed.
+
+To preview locally, open `web/index.html`. For Vercel, import this repository and set the Root Directory to `projects/retail-sales-analysis/web`, framework preset Other (static), no build command, and output directory `.`. A public deployment URL will be added once deployment is confirmed.
