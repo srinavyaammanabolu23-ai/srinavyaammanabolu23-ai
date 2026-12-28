@@ -54,10 +54,11 @@ Python · Machine learning coursework · LLM API integration · Structured AI ou
 
 ## ✨ Featured projects
 
-The **Source & README** links open complete public GitHub repositories with project details, code and setup instructions. The deployed-app links open the public websites separately.
+The **Source & README** links open public GitHub projects with code and setup instructions. The deployed-app links open verified public websites separately.
 
 | Project | Focus | Source & README | Deployed app |
 | :--- | :--- | :--- | :--- |
+| **RetailLens — Retail Sales & Profit Analysis** | Interactive Excel/SQL case study with private CSV upload, filters, KPIs, insights and exports. AI-assisted practice project. | [View project](https://github.com/srinavyaammanabolu23-ai/srinavyaammanabolu23-ai/tree/main/projects/retail-sales-analysis#readme) | [Dashboard source](https://github.com/srinavyaammanabolu23-ai/srinavyaammanabolu23-ai/tree/main/projects/retail-sales-analysis/web) |
 | **WebGrade** | Multi-source product comparison, price normalisation and rating tiers. | [View project](https://github.com/srinavyaammanabolu23-ai/webgrade#readme) | [Try guest search](https://webgrade-ten.vercel.app/) |
 | **Career Craft** | Full-stack career guidance and skill discovery. | [View project](https://github.com/srinavyaammanabolu23-ai/Career-Craft#readme) | [Open sign-in page](https://career-craft-beta.vercel.app/) |
 | **TripCraft AI** | Interactive travel planning with structured AI-generated itineraries. | [View project](https://github.com/srinavyaammanabolu23-ai/TripCraft-AI#readme) | [Try itinerary planner](https://tripcraft-ai-eta.vercel.app/) |
@@ -68,10 +69,6 @@ The **Source & README** links open complete public GitHub repositories with proj
 *Demo checks (28 Dec 2026): WebGrade guest search and TripCraft itinerary generation worked with sample inputs. Career Craft sign-in page and BlogFlow homepage opened; account and publishing features have not been tested. Hosted backends may need a brief startup wait. Source and documentation remain accessible independently of hosting.*
 
 ## 📈 What I'm working on
-
-**[Retail Sales & Profit Analysis](https://github.com/srinavyaammanabolu23-ai/srinavyaammanabolu23-ai/tree/main/projects/retail-sales-analysis#readme)** · *Worked practice project; learning in progress*
-
-An AI-assisted Excel and SQL analysis of 240 fictional retail orders. The published reference includes a dashboard preview, SQL queries, reproducible workbook generation and verified sales, margin and product insights. I'm practicing the formulas and queries to explain the results independently.
 
 **LUMO – Interactive Programming Learning App** · *In progress*
 
