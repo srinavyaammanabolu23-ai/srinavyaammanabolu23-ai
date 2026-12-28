@@ -54,14 +54,18 @@ Python · Machine learning coursework · LLM API integration · Structured AI ou
 
 ## ✨ Featured projects
 
-| Project | Focus |
-| :--- | :--- |
-| [**WebGrade**](https://github.com/srinavyaammanabolu23-ai/webgrade) | Multi-source product comparison, price normalisation and rating tiers. |
-| [**Career Craft**](https://github.com/srinavyaammanabolu23-ai/Career-Craft) | Full-stack career guidance and skill discovery. |
-| [**TripCraft AI**](https://github.com/srinavyaammanabolu23-ai/TripCraft-AI) | Interactive travel planning with structured AI-generated itineraries. |
-| [**FinMandate**](https://github.com/srinavyaammanabolu23-ai/FinMandate) | A hackathon prototype for purpose-aware AI safety guardrails. |
-| [**TaskFlow**](https://github.com/srinavyaammanabolu23-ai/Taskflow.ai) | Task management with a Kanban interface, authentication and productivity insights. |
-| [**BlogFlow**](https://github.com/srinavyaammanabolu23-ai/blog) | Full-stack blogging platform with authentication, posts and comments. |
+The **Source & README** links open complete public GitHub repositories with project details, code and setup instructions. The deployed-app links open the public websites separately.
+
+| Project | Focus | Source & README | Deployed app |
+| :--- | :--- | :--- | :--- |
+| **WebGrade** | Multi-source product comparison, price normalisation and rating tiers. | [View project](https://github.com/srinavyaammanabolu23-ai/webgrade#readme) | [Try guest search](https://webgrade-ten.vercel.app/) |
+| **Career Craft** | Full-stack career guidance and skill discovery. | [View project](https://github.com/srinavyaammanabolu23-ai/Career-Craft#readme) | [Open sign-in page](https://career-craft-beta.vercel.app/) |
+| **TripCraft AI** | Interactive travel planning with structured AI-generated itineraries. | [View project](https://github.com/srinavyaammanabolu23-ai/TripCraft-AI#readme) | [Open trip planner](https://tripcraft-ai-eta.vercel.app/) |
+| **FinMandate** | A hackathon prototype for purpose-aware AI safety guardrails. | [View project](https://github.com/srinavyaammanabolu23-ai/FinMandate#readme) | Source available |
+| **TaskFlow** | Task management with a Kanban interface, authentication and productivity insights. | [View project](https://github.com/srinavyaammanabolu23-ai/Taskflow.ai#readme) | Source available |
+| **BlogFlow** | Full-stack blogging platform with authentication, posts and comments. | [View project](https://github.com/srinavyaammanabolu23-ai/blog#readme) | [Open homepage](https://blog-seven-delta-90.vercel.app/) |
+
+*Student projects: public websites may require sign-in, backend availability or a brief startup wait. Source and documentation remain accessible independently of hosting.*
 
 ## 📈 What I'm working on
 
